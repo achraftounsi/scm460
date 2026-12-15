@@ -1,0 +1,10 @@
+# Minimum versions the course notebooks are tested against.
+# Google Colab ships most of these; notebooks install only what is missing.
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+statsmodels>=0.14
+xgboost>=2.0
+shap>=0.45
+matplotlib>=3.8
+seaborn>=0.13

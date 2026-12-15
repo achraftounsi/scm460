@@ -1,0 +1,10 @@
+# Never publish solutions, answer keys, or per-student variants
+*_solution.ipynb
+solution_notes.md
+instructor_notes.md
+variants/
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.venv/
